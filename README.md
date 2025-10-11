@@ -2,8 +2,7 @@
 **AI Engineer | Machine Learning Specialist | Robotics Enthusiast**  
 
 🌍 **Location:** Alexandria, Egypt  
-📧 **Email:** feloh64@gmail.com  
-📞 **Phone:** +20 1287372777  
+📧 **Email:** feloh64@gmail.com   
 🔗 **LinkedIn:** [linkedin.com/in/filo-hany](https://www.linkedin.com/in/filo-hany)  
 💻 **GitHub:** [github.com/FiloHany](https://github.com/FiloHany)  
 🌐 **Website:** [titan-71f62.web.app](https://titan-71f62.web.app) (TITAN Project)  
@@ -44,16 +43,16 @@ In my free time, I explore AI research, play football, and mentor aspiring devel
 
 ### Robotics & Embedded Systems  
 - ROS (Robot Operating System) / SLAM / Path Planning  
-- Arduino / AVR / ESP32 / FreeRTOS / RTOS  
-- Sensor Integration: LIDAR / IMU / RealSense / Ultrasonic  
-- Communication Protocols: SPI / I2C / UART / MQTT / Bluetooth / Wi-Fi  
+- Arduino / AVR / ESP32 / RTOS  
+- Sensor Integration: LIDAR / IMU / Ultrasonic  
+- Communication Protocols: SPI / I2C / UART / Bluetooth 
 - IoT & Edge AI: TinyML / TensorFlow Lite  
 
 ### Development & Deployment  
 - Mobile: Flutter / React Native  
 - Web/Backend: HTML/CSS / Flask / FastAPI / Node.js / RESTful APIs  
 - Databases: MySQL / SQL Server / SQLite / Firebase  
-- Cloud & DevOps: AWS / Azure / Docker / Kubernetes / Jenkins  
+- Cloud & DevOps: AWS / Azure / Docker / Kubernetes
 - Version Control: Git / GitHub (CI/CD)  
 - Tools: Jupyter Notebooks / Postman / Power BI  
 
@@ -66,7 +65,7 @@ In my free time, I explore AI research, play football, and mentor aspiring devel
 
 ## 💼 Professional Experience  
 ### Freelance AI Engineer & Researcher  
-**Remote** | March 2024 – Present  
+**Remote** | March 2024 – November 2024  
 - Delivered 10+ AI-focused projects for global clients in education and healthcare, including model tuning, data annotation, NLP pipelines, and computer vision solutions.  
 - Co-authored AI research papers on optimization, visualization tools, and video enhancement using GANs.  
 - Developed custom LLM tools, TTS, speech processing systems, and deployed scalable solutions using Docker and Azure.  
