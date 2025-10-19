@@ -4,7 +4,6 @@
 🌍 **Location:** Alexandria, Egypt  
 📧 **Email:** feloh64@gmail.com   
 🔗 **LinkedIn:** [linkedin.com/in/filo-hany](https://www.linkedin.com/in/filo-hany)  
-💻 **GitHub:** [github.com/FiloHany](https://github.com/FiloHany)  
 🌐 **Website:** [titan-71f62.web.app](https://titan-71f62.web.app) (TITAN Project)  
 📸 **Instagram:** [instagram.com/filo_hany_15](https://instagram.com/filo_hany_15)  
 
