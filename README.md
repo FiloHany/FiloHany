@@ -64,7 +64,20 @@ I build LLM agents, predictive models and trading systems. I care most about the
 
 <img src="assets/trade-black.svg" width="100%" alt="Agent signals reach a risk gate. Some are rejected, the rest go on to execution on MetaTrader 5. Illustration only.">
 
-I build trading systems for MetaTrader 5: multi-agent signal pipelines, risk gates, and backtests that charge real spread, slippage and swap. That code is private.
+I build trading systems for MetaTrader 5: multi-agent signal pipelines, risk gates, and backtests that charge real spread, slippage and swap.
+
+| Project | What it does |
+| :-- | :-- |
+| [gold-strategy-research](https://github.com/FiloHany/gold-strategy-research) | Tests gold strategies against measured spread, slippage and swap. 341 variants, none passed, and the report shows why. |
+| [multi-agent-gold-trading](https://github.com/FiloHany/multi-agent-gold-trading) | Event-driven agents for Telegram signals, chart analysis and news, all behind one risk gate. |
+| [mt5-trade-copier](https://github.com/FiloHany/mt5-trade-copier) | Copies trades from one MetaTrader 5 account to many, with a desktop GUI and safety limits. |
+| [news-driven-gold-trading](https://github.com/FiloHany/news-driven-gold-trading) | Trades around economic releases, with a risk gate, journal and live dashboard. |
+| [ichimoku-gold-bots](https://github.com/FiloHany/ichimoku-gold-bots) | Three versions of a trend bot, with tests and honest backtests. |
+| [orderflow-gold-bots](https://github.com/FiloHany/orderflow-gold-bots) | Volume Profile and footprint strategies, with a parameter optimiser. |
+| [inversion-experiment](https://github.com/FiloHany/inversion-experiment) | Would trading the opposite of a losing bot win? A controlled test. |
+| [gridpulse](https://github.com/FiloHany/gridpulse) | A pending-order grid bot rebuilt as a tested Python service, with its risks written down. |
+
+Research code, not financial advice. Client work stays private.
 
 ## Tools
 
