@@ -1,163 +1,80 @@
-# 👋 Hi, I'm Filopater Hany Sadek  
-**AI Engineer | Machine Learning Specialist | Robotics Enthusiast**  
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Filopater Hany, AI Engineer. LLM agents, machine learning and computer vision, tested honestly before they ship.">
+</picture>
 
-🌍 **Location:** Alexandria, Egypt  
-📧 **Email:** feloh64@gmail.com   
-🔗 **LinkedIn:** [linkedin.com/in/filo-hany](https://www.linkedin.com/in/filo-hany)  
-🌐 **Website:** [titan-71f62.web.app](https://titan-71f62.web.app) (TITAN Project)  
-📸 **Instagram:** [instagram.com/filo_hany_15](https://instagram.com/filo_hany_15)  
+<p>
+  <a href="https://www.linkedin.com/in/filo-hany"><img src="https://img.shields.io/badge/LinkedIn-5B34C9?style=flat-square" alt="LinkedIn"></a>
+  <a href="mailto:feloh64@gmail.com"><img src="https://img.shields.io/badge/Email-5B34C9?style=flat-square" alt="Email"></a>
+  <a href="https://orcid.org/0009-0006-3685-0017"><img src="https://img.shields.io/badge/ORCID-5B34C9?style=flat-square" alt="ORCID"></a>
+  <a href="https://www.kaggle.com/felohany"><img src="https://img.shields.io/badge/Kaggle-5B34C9?style=flat-square" alt="Kaggle"></a>
+</p>
 
-![Profile Views](https://komarev.com/ghpvc/?username=FiloHany&color=blue)  
-![GitHub Streak](https://streak-stats.demolab.com?user=FiloHany&theme=radical&hide_border=true)  
+I'm an AI Engineer in Alexandria, Egypt, and a teaching assistant at Pharos University, where I teach machine learning, deep learning and NLP labs.
 
----
+I build LLM agents, predictive models and trading systems. I care most about the part after the demo: leakage-free evaluation, realistic costs, and saying so when a model doesn't work.
 
-## 🚀 About Me  
-I'm a recent graduate in Computer Science and Artificial Intelligence from Pharos University (GPA: 3.44, Graduated 2025), passionate about transforming innovative ideas into scalable AI solutions. With over 2 years of experience in AI engineering, machine learning, computer vision, natural language processing, robotics, and embedded systems, I've delivered 10+ projects that bridge technology and real-world applications.  
+## Selected work
 
-As the Vision & Interaction Architect for the TITAN Virtual Partner project—a holographic AI assistant integrating LLMs, computer vision, and voice cloning—I've presented to Egypt's Prime Minister and earned national recognition. I thrive on solving complex problems at the intersection of AI, robotics, and human-centered design. Currently freelancing, I specialize in building intelligent systems that enhance usability and efficiency.  
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/FiloHany/AgNP-Size-Prediction">AgNP Size Prediction</a></h3>
+      <p>Predicts silver nanoparticle size from synthesis conditions, with nested cross-validation on 30 real records. It also reproduces and fixes the data leak that made R² look like 0.99.</p>
+      <p><code>scikit-learn</code> <code>LightGBM</code> <code>research</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://titan-71f62.web.app">TITAN Virtual Partner</a></h3>
+      <p>A holographic AI companion with LLM conversation, computer vision and voice cloning. I led vision and interaction. Presented to Egypt's Prime Minister.</p>
+      <p><code>LLMs</code> <code>computer vision</code> <code>Raspberry Pi</code> <code>Azure</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3><a href="https://github.com/FiloHany/EDA_Agent">EDA Agent</a></h3>
+      <p>Ask questions about a CSV in plain English and get statistics, charts and a written report. Runs on OpenAI or a local Ollama model.</p>
+      <p><code>LangChain</code> <code>Streamlit</code> <code>Ollama</code></p>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/FiloHany/Video_RAG_MCP">Video RAG over MCP</a></h3>
+      <p>Search inside videos with natural language and pull out the matching clips, served to AI assistants through the Model Context Protocol.</p>
+      <p><code>MCP</code> <code>RAG</code> <code>Ragie</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3><a href="https://github.com/FiloHany/end-to-end-mlops-showcase">End-to-end MLOps</a></h3>
+      <p>One path from experiment tracking to a model served on Kubernetes, in three stages you can run separately.</p>
+      <p><code>MLflow</code> <code>Docker</code> <code>Kubernetes</code></p>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/FiloHany/Auto_Driving_Car_ROS2">Trika, a ROS 2 robot car</a></h3>
+      <p>A differential-drive robot with kinematics, sensor input, localisation and a Gazebo simulation.</p>
+      <p><code>ROS 2</code> <code>Gazebo</code> <code>C++</code> <code>Python</code></p>
+    </td>
+  </tr>
+</table>
 
-In my free time, I explore AI research, play football, and mentor aspiring developers. Let's connect to collaborate on groundbreaking tech!  
+I also build trading systems for MetaTrader 5: multi-agent signal pipelines, risk gates, and backtests that charge real spread, slippage and swap. That code is private.
 
-![AI Engineer](https://img.shields.io/badge/-AI%20Engineer-00C853?style=flat&logo=artificial-intelligence&logoColor=white)  
-![Mobile Developer](https://img.shields.io/badge/-Mobile%20Developer-007ACC?style=flat&logo=flutter&logoColor=white)  
-![Embedded Systems](https://img.shields.io/badge/-Embedded%20Systems-FF6F00?style=flat&logo=arduino&logoColor=white)  
+## Tools
 
----
+| Area | What I use |
+| :-- | :-- |
+| **LLMs and agents** | LangChain, RAG, MCP, OpenAI and Anthropic APIs, Ollama |
+| **Machine learning** | PyTorch, TensorFlow, scikit-learn, LightGBM, OpenCV, YOLO |
+| **Backend and delivery** | Python, FastAPI, SQL, Docker, Kubernetes, MLflow |
+| **Robotics and mobile** | ROS 2, Arduino, ESP32, Flutter |
 
-## 🛠️ Skills  
-### Programming Languages  
-- Python 🐍  
-- C++ / C# / C  
-- Dart (Flutter)  
-- Java  
-- Bash/Shell Scripting  
+## Recognition
 
-### Machine Learning & AI  
-- TensorFlow / Keras / PyTorch  
-- Scikit-learn / Pandas / NumPy / Matplotlib / Seaborn  
-- NLP: GPT / BERT / LangChain / spaCy / NLTK  
-- Computer Vision: OpenCV / YOLO / Haar Cascades  
-- Reinforcement Learning: Q-Learning / OpenAI Gym  
+- Presented TITAN to Egypt's Prime Minister, Dr. Moustafa Madbouly
+- 2nd place, Inria Africa AI Challenge
+- 2nd place, Pharos University Olympiad Entrepreneurship Competition
+- Head of Mentors, AI and Robotics tracks, Hult Prize
 
-### Robotics & Embedded Systems  
-- ROS (Robot Operating System) / SLAM / Path Planning  
-- Arduino / AVR / ESP32 / RTOS  
-- Sensor Integration: LIDAR / IMU / Ultrasonic  
-- Communication Protocols: SPI / I2C / UART / Bluetooth 
-- IoT & Edge AI: TinyML / TensorFlow Lite  
-
-### Development & Deployment  
-- Mobile: Flutter / React Native  
-- Web/Backend: HTML/CSS / Flask / FastAPI / Node.js / RESTful APIs  
-- Databases: MySQL / SQL Server / SQLite / Firebase  
-- Cloud & DevOps: AWS / Azure / Docker / Kubernetes
-- Version Control: Git / GitHub (CI/CD)  
-- Tools: Jupyter Notebooks / Postman / Power BI  
-
-![Python](https://img.shields.io/badge/Python-Expert-3776AB?style=for-the-badge&logo=python&logoColor=white)  
-![TensorFlow](https://img.shields.io/badge/TensorFlow-Advanced-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)  
-![ROS](https://img.shields.io/badge/ROS-Specialist-22314E?style=for-the-badge&logo=ros&logoColor=white)  
-![Flutter](https://img.shields.io/badge/Flutter-Developer-02569B?style=for-the-badge&logo=flutter&logoColor=white)  
-
----
-
-## 💼 Professional Experience  
-### Freelance AI Engineer & Researcher  
-**Remote** | March 2024 – November 2024  
-- Delivered 10+ AI-focused projects for global clients in education and healthcare, including model tuning, data annotation, NLP pipelines, and computer vision solutions.  
-- Co-authored AI research papers on optimization, visualization tools, and video enhancement using GANs.  
-- Developed custom LLM tools, TTS, speech processing systems, and deployed scalable solutions using Docker and Azure.  
-
-### Junior Teaching Assistant, Pharos University  
-**Alexandria, Egypt** | August 2023 – September 2023  
-- Conducted 16-hour training on Python and machine learning fundamentals for 40+ students and faculty.  
-- Mentored in AI concepts, Jupyter Notebooks, and practical ML applications; designed lab assignments and tutorials.  
-- Collaborated with professors to align content with industry-relevant artificial intelligence skills.  
-
----
-
-## 🎓 Education  
-### B.Sc. in Computer Science and Artificial Intelligence  
-**Pharos University, Alexandria, Egypt** | Graduated: 2025 | GPA: 3.44  
-- Relevant Coursework: Advanced AI Techniques, Robotics, Embedded Systems, Machine Learning, Data Structures.  
-- Capstone Project: TITAN – Emotionally Intelligent AI Hologram (Supervisor: Dr. Soheir Ahmed) – Integrated LLMs, computer vision, voice cloning; deployed on Raspberry Pi and Azure.  
-
-### Secondary Education  
-**Lycee El Horreya & Saint Vincent de Paul School, Alexandria, Egypt**  
-- Focus: Science, Technology, Mathematics, and Sciences.  
+B.Sc. in Computer Science and Artificial Intelligence, Pharos University, 2025. Deep Learning Specialization, Coursera, 2025.
 
 ---
 
-## 📂 Key Projects  
-Here are some of my highlighted repositories and projects:  
-
-- **[TITAN Virtual Partner](https://titan-71f62.web.app)**: Full-stack holographic AI assistant with LLMs, computer vision, voice cloning, real-time feedback, and IoT integration. Presented to Egypt's Prime Minister. (Role: Vision & Interaction Architect)  
-- **[Attendance-system-with-Biometric-mobile-app](https://github.com/FiloHany/Attendance-system-with-Biometric-mobile-app)**: Flutter-based mobile app with fingerprint authentication and cloud-integrated real-time reporting. (Dart)  
-- **[Auto_Driving_Car_ROS2](https://github.com/FiloHany/Auto_Driving_Car_ROS2)**: Autonomous driving car using ROS2 for navigation and control. (Makefile)  
-- **[Toku-Japanese-Learning-app-](https://github.com/FiloHany/Toku-Japanese-Learning-app-)**: Interactive app for learning Japanese. (C++)  
-- **[smart_investiment](https://github.com/FiloHany/smart_investiment)**: AI-driven investment tool. (Python)  
-- **[Basketball-app](https://github.com/FiloHany/Basketball-app)**: Simple basketball score tracker. (C++)  
-- **CNN-Based Gender Recognition**: Achieved >90% accuracy on custom datasets using OpenCV, handling diverse scenarios like hijabs.  
-- **ROS-Based Waiter Robot**: Autonomous navigation with SLAM, path planning, and customer interaction.  
-- **Home Automation System**: Embedded C Bluetooth-controlled system with security features (ITI Project).  
-- **Concentration-Based Attendance System**: ML-driven engagement scoring from video inputs.  
-- **Agent-Based Simulation**: Multi-agent coordination system in Python.  
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=FiloHany&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=FiloHany&layout=compact&theme=radical)  
-
----
-
-## 🏆 Certifications & Training  
-- **AI Engineering Certificate** – DeepLearning.AI | February 2025  
-- **Supervised Machine Learning: Regression and Classification** – DeepLearning.AI, Coursera  
-- **Unsupervised Learning, Recommenders, Reinforcement Learning** – DeepLearning.AI, Coursera  
-- **Advanced Learning Algorithms** – DeepLearning.AI, Coursera  
-- **Deep Learning Specialization** – Coursera | July 2025  
-- **Certificate in Advanced Robotics and AI** – Robotics Institute | June 2025  
-- **Embedded Systems & IoT** – ITI (160 hours), Zatech (50 hours)  
-- **Robotics: Sensors, Motion Planning, Navigation** – Smart Technology (50 hours)  
-- **Startup & Innovation Training** – ITIDA (45 hours)  
-- **Python & Intro to Programming** – Kaggle  
-- **Introduction to Back-End Development** – Meta, Coursera | November 2023  
-- **Pharos University Teaching Assistant Certificate**  
-
----
-
-## 🎖️ Awards & Achievements  
-- **National Showcase**: Presented TITAN to Egypt's Prime Minister H.E. Dr. Moustafa Madbouly and Minister Dr. Amr Talaat.  
-- **2nd Place** – Inria Africa AI Challenge  
-- **2nd Place** – Pharos University Olympiad Entrepreneurship Competition  
-- **Top AI Team** – Pharos University  
-- **Presenter** – IEEE AASTMT & Military Technical College AI Conference  
-- **Gen Z Program Recognition** – Innovation Support Fund (ISF)  
-- **Certified Teaching Assistant** – Pharos University  
-- **2nd Place** – Intra-Africa Competition at PUA (for TITAN)  
-- **Special Recognition** – International Conference of the Military Technical College – AI Track  
-- **2nd Grand Egyptian Museum Hackathon** Participant  
-
----
-
-## 👥 Leadership & Engagement  
-- **Vice President** – ICMTC AI Community, Pharos University Chapter  
-- **Head of Mentors** – Hult Prize Competition, AI & Robotics Tracks  
-- Active contributor to open-source and academic research, fostering innovation in AI and robotics.  
-
----
-
-## 🌍 Languages  
-- **Arabic**: Native  
-- **English**: Intermediate / Technical Proficiency  
-
-## ⚽ Interests  
-- Robotics & AI Research  
-- Virtual Assistants & Holographic Tech  
-- Football  
-- Exploring new tech stacks and mentoring young developers  
-
----
-
-Thanks for visiting my profile! Feel free to reach out for collaborations, opportunities, or just to chat about AI. 🚀  
-
-![Trophy](https://github-profile-trophy.vercel.app/?username=FiloHany&theme=radical)
+Working on agents, applied ML or trading research? [Email me](mailto:feloh64@gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/filo-hany).
